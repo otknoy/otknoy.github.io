@@ -1,4 +1,4 @@
-FROM node:26.14.0 AS builder
+FROM node:26.15.0 AS builder
 
 WORKDIR /app
 COPY package.json .
