@@ -1,0 +1,9 @@
+{
+  "name": "otknoy-github-io",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  "previews": {}
+}
