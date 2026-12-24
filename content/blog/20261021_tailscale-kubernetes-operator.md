@@ -9,7 +9,7 @@ date: 2026-10-21
 [Tailscale Kubernetes Operator][operator] は、Service や Ingress の設定を監視し、tailnet からの通信を中継するプロキシ Pod を自動で作成・設定します。
 さらに API server proxy を有効にすれば、Tailscale の認証情報を使って`kubectl`からクラスタを操作できます。
 
-マニフェストは [home_server リポジトリ][repository]で管理しています。
+マニフェストは [homelab リポジトリ][repository]で管理しています。
 ここで紹介する構成は、2026年10月21日時点のものです。
 
 ## 構成
@@ -251,7 +251,7 @@ Tailscale Kubernetes Operator を使って、アプリケーションの公開�
 [ingress]: https://tailscale.com/docs/kubernetes-operator/ingress
 [api-server]: https://tailscale.com/docs/kubernetes-operator/api-server-access
 [auth-rbac]: https://tailscale.com/docs/kubernetes-operator/api-server-access/auth-and-rbac
-[repository]: https://github.com/otknoy/home_server/tree/14dd9bd59836043564f82c0fe507b9bd693c1d46
-[kustomization]: https://github.com/otknoy/home_server/blob/14dd9bd59836043564f82c0fe507b9bd693c1d46/k8s/manifest/platform/tailscale/kustomization.yaml
-[gateway]: https://github.com/otknoy/home_server/blob/14dd9bd59836043564f82c0fe507b9bd693c1d46/k8s/manifest/platform/gateway/gateway.yaml
-[proxy-rbac]: https://github.com/otknoy/home_server/blob/14dd9bd59836043564f82c0fe507b9bd693c1d46/k8s/manifest/platform/tailscale/api-server-proxy-rbac.yaml
+[repository]: https://github.com/otknoy/homelab/tree/14dd9bd59836043564f82c0fe507b9bd693c1d46
+[kustomization]: https://github.com/otknoy/homelab/blob/14dd9bd59836043564f82c0fe507b9bd693c1d46/k8s/manifest/platform/tailscale/kustomization.yaml
+[gateway]: https://github.com/otknoy/homelab/blob/14dd9bd59836043564f82c0fe507b9bd693c1d46/k8s/manifest/platform/gateway/gateway.yaml
+[proxy-rbac]: https://github.com/otknoy/homelab/blob/14dd9bd59836043564f82c0fe507b9bd693c1d46/k8s/manifest/platform/tailscale/api-server-proxy-rbac.yaml

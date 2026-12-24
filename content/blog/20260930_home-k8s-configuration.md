@@ -5,7 +5,7 @@ date: 2026-09-30
 ---
 
 自作のアプリケーションや興味のある技術を試すために、自宅で k8s クラスタを運用しています。
-この記事では、[home_server リポジトリ](https://github.com/otknoy/home_server/tree/b98a34237a4e238418018f9b9524546cf2f52589)をもとに、2026年9月30日時点の構成を記録します。
+この記事では、[homelab リポジトリ](https://github.com/otknoy/homelab/tree/b98a34237a4e238418018f9b9524546cf2f52589)をもとに、2026年9月30日時点の構成を記録します。
 
 ## 全体構成
 
