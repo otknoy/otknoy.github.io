@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0tumwyslo112n.css","style"]
-:HL["/_next/static/chunks/345endukfhul2.css","style"]
+:HL["/_next/static/chunks/3wl0w-ah230iy.css","style"]
+:HL["/_next/static/chunks/131le-yj4ka8v.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"20261021_tailscale-kubernetes-operator","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":262240,"c":"$Q2"}]]
-0:{"b":"HPG5Ql6k5VOy57PMftaE5","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"odAI3tMii-rnewySiCa0m","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
