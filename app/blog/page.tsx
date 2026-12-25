@@ -18,7 +18,7 @@ export default function Blog() {
     <main className={`pageContainer ${styles.page}`}>
       <Header activeBlog />
       <section className={styles.title}>
-        <h1>Blog.</h1>
+        <h1>Blog</h1>
         <p>技術メモ。その他いろいろ。</p>
       </section>
 
@@ -32,12 +32,6 @@ export default function Blog() {
                   <h2>{post.title}</h2>
                   <p>{post.description}</p>
                 </div>
-                <span
-                  className={`linkArrow ${styles.arrow}`}
-                  aria-hidden="true"
-                >
-                  →
-                </span>
               </Link>
             </li>
           ))}

@@ -1,0 +1,24 @@
+.page {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+  padding-block: clamp(44px, 8vw, 72px) 48px;
+}
+
+.content h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+.content p {
+  margin: 12px 0 24px;
+  color: var(--muted);
+  line-height: 1.75;
+}
